@@ -1,7 +1,4 @@
 # Portfolio
-Got it — here is a **plain Notepad-style README.md content** (no formatting blocks, just copy and paste into a `.md` file):
-
----
 
 # Oshini Rodrigo — Developer & Designer Portfolio
 
