@@ -94,7 +94,3 @@ Email: [oshini2006@gmail.com](mailto:oshini2006@gmail.com)
 * Add project filtering
 * Improve accessibility
 * Deploy online using GitHub Pages or Netlify
-
----
-
-If you want, I can also convert this into a **Word/PDF submission format** for your assignment.
